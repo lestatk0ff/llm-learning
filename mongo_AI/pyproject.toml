@@ -1,0 +1,15 @@
+[project]
+name = "llm-play"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "langchain>=0.3.27",
+    "langchain-community>=0.3.31",
+    "langchain-mongodb>=0.7.0",
+    "langchain-openai>=0.3.35",
+    "pymongo>=4.15.3",
+    "scikit-learn>=1.7.2",
+    "sentence-transformers>=5.1.1",
+]

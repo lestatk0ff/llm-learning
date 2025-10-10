@@ -13,7 +13,7 @@ from langchain.agents import (
 )
 
 
-information = "Anton Kaminski Epam LinkedIn Belarus"
+information = "Raman udovich Epam LinkedIn Belarus"
 
 
 def test_1():
@@ -59,7 +59,7 @@ def test_2():
 
     tools_for_agent = [
         Tool(
-            name="Search Man's details",
+            name="Crawl Google 4 LinkedIn profile page",
             func=get_person_url_tavily,
             description="useful for when you need to look up a person's details like URL"
         )
@@ -93,5 +93,4 @@ def test_3():
 
 
 if __name__ == "__main__":
-    #main()
     test_3()
